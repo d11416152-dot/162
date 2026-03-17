@@ -1,0 +1,14 @@
+C:\Users\Administrator\source\repos\162\bin\Debug\net10.0\162.exe
+C:\Users\Administrator\source\repos\162\bin\Debug\net10.0\162.deps.json
+C:\Users\Administrator\source\repos\162\bin\Debug\net10.0\162.runtimeconfig.json
+C:\Users\Administrator\source\repos\162\bin\Debug\net10.0\162.dll
+C:\Users\Administrator\source\repos\162\bin\Debug\net10.0\162.pdb
+C:\Users\Administrator\source\repos\162\obj\Debug\net10.0\162.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\162\obj\Debug\net10.0\162.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\162\obj\Debug\net10.0\162.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\162\obj\Debug\net10.0\162.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\162\obj\Debug\net10.0\162.dll
+C:\Users\Administrator\source\repos\162\obj\Debug\net10.0\refint\162.dll
+C:\Users\Administrator\source\repos\162\obj\Debug\net10.0\162.pdb
+C:\Users\Administrator\source\repos\162\obj\Debug\net10.0\162.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\162\obj\Debug\net10.0\ref\162.dll
